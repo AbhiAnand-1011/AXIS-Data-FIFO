@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/Abhishek/OneDrive/Desktop/axi_stream_fifo/axi_stream_fifo.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/Abhishek/OneDrive/Desktop/axi_stream_fifo/rtl/axi_stream_wrapper.v,1780407473,verilog,,C:/Users/Abhishek/OneDrive/Desktop/axi_stream_fifo/rtl/sync_fifo.v,,axi_stream_wrapper,,,../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/Abhishek/OneDrive/Desktop/axi_stream_fifo/rtl/sync_fifo.v,1780406773,verilog,,C:/Users/Abhishek/OneDrive/Desktop/axi_stream_fifo/tb/axi_stream_wrapper_tb.v,,sync_fifo,,,../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/Abhishek/OneDrive/Desktop/axi_stream_fifo/tb/axi_stream_wrapper_tb.v,1780407145,verilog,,,,axi_stream_wrapper_tb,,,../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/Abhishek/OneDrive/Desktop/axi_stream_fifo/tb/sync_fifo_tb.v,1780398909,verilog,,,,sync_fifo_tb,,,../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,

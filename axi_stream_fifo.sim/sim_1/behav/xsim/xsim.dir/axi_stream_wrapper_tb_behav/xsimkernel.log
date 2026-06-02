@@ -1,0 +1,4 @@
+Running: xsim.dir/axi_stream_wrapper_tb_behav/xsimk.exe -simmode gui -wdb axi_stream_wrapper_tb_behav.wdb -simrunnum 0 -socket 64062
+Design successfully loaded
+Design Loading Memory Usage: 11060 KB (Peak: 11060 KB)
+Design Loading CPU Usage: 77 ms
